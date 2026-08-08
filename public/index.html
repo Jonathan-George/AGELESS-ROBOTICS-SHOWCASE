@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="AGELESS ROBOTICS — Autonomous Electronic Survivability for the Robotics Age."
+    >
+
+    <title>AGELESS ROBOTICS</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/styles.css"
+    >
+</head>
+
+<body>
+
+    <main class="shell">
+
+        <header class="header">
+
+            <div>
+                <div class="eyebrow">
+                    AUTONOMOUS ELECTRONIC SURVIVABILITY
+                </div>
+
+                <h1>
+                    AGELESS ROBOTICS
+                </h1>
+
+                <p class="subtitle">
+                    Experimental architecture for autonomous systems
+                    capable of responding to internal electronic failure
+                    while preserving mission-critical functionality.
+                </p>
+            </div>
+
+            <div class="prototype-badge">
+                PUBLIC DIGITAL SHOWCASE
+            </div>
+
+        </header>
+
+
+        <section class="hero">
+
+            <div class="hero-copy">
+
+                <span class="section-label">
+                    RESEARCH THESIS
+                </span>
+
+                <h2>
+                    What if autonomous machines could survive
+                    failures inside their own electronics?
+                </h2>
+
+                <p>
+                    AGELESS ROBOTICS explores electronic architectures
+                    designed around autonomous fault detection,
+                    isolation, reconfiguration, restoration and
+                    recovery verification.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <section class="sequence">
+
+            <div class="sequence-item">
+                <span>01</span>
+                <strong>DETECT</strong>
+                <small>Recognize abnormal operating conditions</small>
+            </div>
+
+            <div class="arrow">→</div>
+
+            <div class="sequence-item">
+                <span>02</span>
+                <strong>ISOLATE</strong>
+                <small>Separate compromised pathways</small>
+            </div>
+
+            <div class="arrow">→</div>
+
+            <div class="sequence-item">
+                <span>03</span>
+                <strong>RECONFIGURE</strong>
+                <small>Use available system redundancy</small>
+            </div>
+
+            <div class="arrow">→</div>
+
+            <div class="sequence-item">
+                <span>04</span>
+                <strong>RESTORE</strong>
+                <small>Recover mission-critical services</small>
+            </div>
+
+            <div class="arrow">→</div>
+
+            <div class="sequence-item">
+                <span>05</span>
+                <strong>VERIFY</strong>
+                <small>Confirm recovery</small>
+            </div>
+
+        </section>
+
+
+        <section class="grid">
+
+            <article class="panel status-panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <span class="section-label">
+                            LIVE SHOWCASE
+                        </span>
+
+                        <h3>
+                            Electronic Survivability Demonstration
+                        </h3>
+                    </div>
+
+                    <div
+                        id="phaseBadge"
+                        class="phase-badge"
+                    >
+                        LOADING
+                    </div>
+                </div>
+
+
+                <div class="metrics">
+
+                    <div class="metric">
+                        <span>PRIMARY PATH</span>
+                        <strong id="primaryPath">—</strong>
+                    </div>
+
+                    <div class="metric">
+                        <span>BACKUP PATH</span>
+                        <strong id="backupPath">—</strong>
+                    </div>
+
+                    <div class="metric">
+                        <span>CRITICAL SERVICES</span>
+                        <strong id="serviceCount">—</strong>
+                    </div>
+
+                </div>
+
+
+                <div class="services">
+
+                    <div class="service">
+                        <span class="service-dot" id="computeDot"></span>
+                        <div>
+                            <strong>Compute</strong>
+                            <small id="computeStatus">Checking</small>
+                        </div>
+                    </div>
+
+                    <div class="service">
+                        <span class="service-dot" id="sensingDot"></span>
+                        <div>
+                            <strong>Sensing</strong>
+                            <small id="sensingStatus">Checking</small>
+                        </div>
+                    </div>
+
+                    <div class="service">
+                        <span class="service-dot" id="communicationsDot"></span>
+                        <div>
+                            <strong>Communications</strong>
+                            <small id="communicationsStatus">Checking</small>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="controls">
+
+                    <button
+                        class="button secondary"
+                        id="resetButton"
+                    >
+                        Reset
+                    </button>
+
+                    <button
+                        class="button danger"
+                        id="faultButton"
+                    >
+                        Inject Demo Failure
+                    </button>
+
+                    <button
+                        class="button primary"
+                        id="healButton"
+                    >
+                        Demonstrate Recovery
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <article class="panel">
+
+                <span class="section-label">
+                    SIMULATED TELEMETRY
+                </span>
+
+                <h3>
+                    Electrical State
+                </h3>
+
+                <div class="telemetry-row">
+                    <span>Bus Voltage</span>
+                    <strong id="voltage">—</strong>
+                </div>
+
+                <div class="telemetry-row">
+                    <span>Primary Temperature</span>
+                    <strong id="temperature">—</strong>
+                </div>
+
+                <div class="telemetry-row">
+                    <span>Primary Current</span>
+                    <strong id="current">—</strong>
+                </div>
+
+                <div class="telemetry-row">
+                    <span>Availability</span>
+                    <strong id="availability">—</strong>
+                </div>
+
+                <div class="notice">
+                    Public demonstration telemetry is synthetic.
+                    Proprietary recovery and physical-control
+                    implementation is intentionally not exposed.
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <section class="panel event-panel">
+
+            <span class="section-label">
+                SYSTEM EVENT
+            </span>
+
+            <p id="eventMessage">
+                Loading AGELESS ROBOTICS demonstration...
+            </p>
+
+            <small id="eventTime"></small>
+
+        </section>
+
+
+        <section class="applications">
+
+            <span class="section-label">
+                POTENTIAL APPLICATION DOMAINS
+            </span>
+
+            <div class="application-grid">
+
+                <div>
+                    <strong>Robotics</strong>
+                    <span>Long-duration autonomous machines</span>
+                </div>
+
+                <div>
+                    <strong>Space Systems</strong>
+                    <span>Remote missions with limited repair access</span>
+                </div>
+
+                <div>
+                    <strong>Industrial Autonomy</strong>
+                    <span>Mission-critical automated equipment</span>
+                </div>
+
+                <div>
+                    <strong>Remote Infrastructure</strong>
+                    <span>Systems operating beyond immediate human reach</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+
+            <strong>
+                AGELESS ROBOTICS
+            </strong>
+
+            <span>
+                Autonomous Electronic Survivability for the Robotics Age
+            </span>
+
+            <small>
+                Phase 1 Public Digital Showcase ·
+                Simulated Electrical Telemetry ·
+                Detailed implementation remains proprietary
+            </small>
+
+        </footer>
+
+    </main>
+
+
+    <script src="/static/app.js"></script>
+
+</body>
+</html>
